@@ -4127,3 +4127,7 @@ html.intro-seen.is-loading { overflow: auto; }
   .faqhome__inner { grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: clamp(2rem, 5vw, 4.5rem); align-items: start; }
   .faqhome__intro { position: sticky; top: calc(var(--nav-h) + var(--nav-gap) + 1.5rem); }
 }
+
+/* Fotos de catálogo con fondo blanco: multiply funde el blanco con el fondo de la tarjeta,
+   así conviven con las fotos recortadas (sin fondo) sin verse como un recuadro blanco. */
+.card__img { mix-blend-mode: multiply; }

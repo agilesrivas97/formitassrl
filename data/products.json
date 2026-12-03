@@ -259,7 +259,8 @@
       "val": "8",
       "unit": "min"
     },
-    "attr": "Provenzal incluida · lista para servir"
+    "attr": "Provenzal incluida · lista para servir",
+    "image": "/catalog/filet-romana.webp"
   },
   {
     "id": "prod-4",
@@ -412,7 +413,8 @@
       "val": "3",
       "unit": "min"
     },
-    "attr": "Provenzal incluida · sabor mediterráneo"
+    "attr": "Provenzal incluida · sabor mediterráneo",
+    "image": "/catalog/rabas-romana.webp"
   },
   {
     "id": "prod-15",
@@ -531,7 +533,7 @@
     "badge": "Vegetales y quesos",
     "shape": "barrita-mozza",
     "title": "Barritas de mozzarella pre fritas",
-    "image": "/catalog/Barritas de muza BM40.webp",
+    "image": "/catalog/barritas-muzza.webp",
     "packSize": "3kg",
     "packs": [
       "3kg",
@@ -565,7 +567,8 @@
       "val": "3",
       "unit": "min"
     },
-    "attr": "Finas hierbas · queso que se estira"
+    "attr": "Finas hierbas · queso que se estira",
+    "image": "/catalog/barritas-muzza-crocantes.webp"
   },
   {
     "id": "prod-18",
@@ -586,6 +589,7 @@
       "val": "12",
       "unit": "min"
     },
-    "attr": "Relleno cremoso · sin TACC"
+    "attr": "Relleno cremoso · sin TACC",
+    "image": "/catalog/bocaditos-espinaca.webp"
   }
 ]
