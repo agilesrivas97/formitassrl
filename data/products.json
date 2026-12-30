@@ -137,6 +137,7 @@
     "cat": "pollo",
     "badge": "Pollo",
     "shape": "barrita",
+    "image": "/catalog/deditos-pollo.webp",
     "title": "Deditos de pollo crocantes a las finas hierbas",
     "packSize": "3kg",
     "packs": [
